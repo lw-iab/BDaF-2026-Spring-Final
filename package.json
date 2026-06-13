@@ -1,0 +1,22 @@
+{
+  "scripts": {
+    "analyze:gas-fees": "hardhat run scripts/analyze-gas-fees.ts",
+    "sepolia:payload": "hardhat run scripts/sepolia-payload-analysis.ts",
+    "zksync:payload": "hardhat run scripts/zksync-payload-analysis.ts"
+    ,
+    "relayer:run": "hardhat run scripts/l2-to-l1-relayer.ts"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.1.6",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.6",
+    "@types/node": "^22.19.19",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.5.1",
+    "typescript": "~6.0.3",
+    "viem": "^2.51.0"
+  },
+  "type": "module",
+  "dependencies": {
+    "c-kzg": "^4.1.0"
+  }
+}
